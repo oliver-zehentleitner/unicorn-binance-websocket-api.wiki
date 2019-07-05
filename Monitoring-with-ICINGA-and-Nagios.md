@@ -1,10 +1,11 @@
-# check_unicorn_monitoring_api
+## Description
+With `binance_websocket_api_manager.start_monitoring_api()` you can start a restful API service to report the status of the UNICORN Binance WebSocket API Manager to a monitoring system inclusive performance metrics.
 
-[ICINGA](https://icinga.com)/[Nagios](https://www.nagios.com) check_command '[check_unicorn_monitoring_api](https://exchange.icinga.com/bithon/check_unicorn_monitoring_api)' for the UNICORN Monitoring Rest API.
+The [ICINGA](https://icinga.com)/[Nagios](https://www.nagios.com) check_command '[check_unicorn_monitoring_api](https://exchange.icinga.com/bithon/check_unicorn_monitoring_api)' for the UNICORN Monitoring Rest API can connect to this restful API, collect the data and deliver it to the ICINGA/Nagios system.
 
-Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](https://www.unicorn-data.com/blog/article-details/howto-monitoring-unicorn-binance-websocket-api-manager-with-icinga2.html) to learn, how you can connect your application with ICINGA2
+Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](https://www.unicorn-data.com/blog/article-details/howto-monitoring-unicorn-binance-websocket-api-manager-with-icinga2.html) to learn, how you can connect your application with ICINGA2.
 
-## Monitoring
+## Technical
 ### Status
 OK, WARNING, CRITICAL or UNKOWN
 - WARNING: on restarts, available updates ([UNICORN Binance WebSocket API](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api) and [UnicornFy](https://github.com/unicorn-data-analysis/unicorn_fy))
