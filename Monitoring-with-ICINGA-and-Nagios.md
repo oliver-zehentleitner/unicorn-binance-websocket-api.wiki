@@ -7,7 +7,7 @@ Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](
 ## Monitoring
 ### Status
 OK, WARNING, CRITICAL or UNKOWN
-- WARNING: on restarts, available updates (UNICORN Binance WebSocket API and UnicornFy)
+- WARNING: on restarts, available updates ([UNICORN Binance WebSocket API](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api) and [UnicornFy](https://github.com/unicorn-data-analysis/unicorn_fy))
 - CRITICAL: crashed streams
 - UNKOWN: the check_command is not able to connect to the monitoring API services
 
