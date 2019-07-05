@@ -1,13 +1,15 @@
-# check_binance_websocket_api_manager
-[ICINGA](https://icinga.com)/Nagios check_command '[check_binance_websocket_api_manager](https://exchange.icinga.com/bithon/check_binance_websocket_api_manager)' for the [UNICORN Binance WebSocket API](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api).
+# check_unicorn_monitoring_api
 
-Requirements are listed in [requirements.txt](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api/blob/master/tools/icinga/requirements.txt)
+[ICINGA](https://icinga.com)/Nagios check_command '[check_unicorn_monitoring_api](https://exchange.icinga.com/bithon/check_unicorn_monitoring_api)' for the UNICORN Monitoring Rest API.
 
-This command is written in python 3 and depends on the monitoring API service of [UNICORN Binance WebSocket API](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api) which needs to get started with `binance_websocket_api_manager.start_monitoring_api()`. Run [example_monitoring.py](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api/blob/master/example_monitoring.py) to see an example!
+Requirements are listed in [requirements.txt](https://github.com/unicorn-data-analysis/check_unicorn_monitoring_api/blob/master/requirements.txt)
 
-Run `./check_binance_websocket_api_manager -h` for further information!
+This command is written in python 3 and depends on the UNICORN Monitoring Rest API service of
+- [UNICORN Binance WebSocket API](https://github.com/unicorn-data-analysis/unicorn-binance-websocket-api)
 
-Download the latest stable release from https://exchange.icinga.com/bithon/check_binance_websocket_api_manager/releases
+Run `./check_unicorn_monitoring_api -h` for further information!
+
+Download the latest stable release from https://exchange.icinga.com/bithon/check_unicorn_monitoring_api/releases
 
 Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](https://www.unicorn-data.com/blog/article-details/howto-monitoring-unicorn-binance-websocket-api-manager-with-icinga2.html) to learn, how you can connect your application with ICINGA2
 
@@ -33,6 +35,3 @@ OK, WARNING, CRITICAL or UNKOWN
 ## Parameter
 Use `binance_websocket_api_manager.start_monitoring_api(warn_on_update=False)` to disable the WARNING status on 
 available updates.
-
-## TODO
-- implement individual warning and criticial status for specific metrics (http://nagios-plugins.org/doc/guidelines.html)
