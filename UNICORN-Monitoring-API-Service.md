@@ -20,14 +20,14 @@ OK, WARNING, CRITICAL or UNKOWN
 - UNKOWN: the check_command is not able to connect to the monitoring API services
 
 ### Perfdata
-- average receives per second since last status check
-- average speed per second since last status check
-- total received bytes since start
-- total received length since start
-- stream_buffer length
-- stream_buffer items
+- average_receives_per_second
+- current_receiving_speed_per_second
+- total_received_length
+- total_received_size
+- stream_buffer_size
+- stream_buffer_length
 - reconnects
-- uptime
+- uptime_days
 
 ![icinga2-demo](https://s3.gifyu.com/images/icinga2-unicorn_binance_websocket_api.png)
 
