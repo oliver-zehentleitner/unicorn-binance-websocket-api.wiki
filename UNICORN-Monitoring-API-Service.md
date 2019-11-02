@@ -3,7 +3,7 @@ With `binance_websocket_api_manager.start_monitoring_api()` you can start a rest
 
 The [ICINGA](https://icinga.com)/[Nagios](https://www.nagios.com) check_command '[check_unicorn_monitoring_api.py](https://github.com/oliver-zehentleitner/check_unicorn_monitoring_api)' for the UNICORN Monitoring API can connect to this restful API service, collect the data and deliver it to the ICINGA/Nagios system.
 
-Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](https://www.unicorn-data.com/blog/article-details/howto-monitoring-unicorn-binance-websocket-api-manager-with-icinga2.html) to learn, how you can connect your application with ICINGA2.
+Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](https://www.technopathy.club/2019/11/02/howto-monitoring-unicorn-binance-websocket-api-manager-with-icinga2/) to learn, how you can connect your application with ICINGA2.
 
 ## Technical
 ### Status
