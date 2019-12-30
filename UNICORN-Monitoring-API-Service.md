@@ -5,6 +5,8 @@ The [ICINGA](https://icinga.com)/[Nagios](https://www.nagios.com) check_command 
 
 Read the [Howto: Monitoring UNICORN Binance WebSocket API Manager with ICINGA2](https://www.technopathy.club/2019/11/02/howto-monitoring-unicorn-binance-websocket-api-manager-with-icinga2/) to learn, how you can connect your application with ICINGA2.
 
+[Module documentation](https://oliver-zehentleitner.github.io/unicorn-binance-websocket-api/unicorn_binance_websocket_api.html#module-unicorn_binance_websocket_api.unicorn_binance_websocket_api_restserver)
+
 ## Technical
 ### Status
 OK, WARNING, CRITICAL or UNKOWN
