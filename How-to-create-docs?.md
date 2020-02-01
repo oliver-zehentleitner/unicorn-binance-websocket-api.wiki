@@ -10,6 +10,6 @@ make html -d
 ```
 
 ```
-rm ../docs -r
+rm -r ../docs
 mv build/html ../docs
 ```
