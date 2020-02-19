@@ -1,4 +1,4 @@
-## *NIX
+## LINUX/UNIX
 
 ### For apt (Ubuntu, Debian...):
 ```
