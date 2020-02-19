@@ -1,3 +1,5 @@
+If you run into errors, please try those hints:
+
 ## LINUX/UNIX
 
 ### For apt (Ubuntu, Debian...):
