@@ -1,6 +1,59 @@
-If you have troubles try this:
+## *NIX
+
+### For apt (Ubuntu, Debian...):
 ```
-$ python3 -m pip install setuptools --upgrade
-$ python3 -m pip install wheel --upgrade
-$ python3 -m pip install unicorn-binance-websocket-api --upgrade
+sudo apt-get install python3-dev 
+python3 -m pip install setuptools --upgrade
+python3 -m pip install wheel --upgrade
+python3 -m pip install unicorn-binance-websocket-api --upgrade
+```
+
+### For yum (CentOS, RHEL...):
+```
+sudo yum install python3-devel
+python3 -m pip install setuptools --upgrade
+python3 -m pip install wheel --upgrade
+python3 -m pip install unicorn-binance-websocket-api --upgrade
+```
+
+### For dnf (Fedora...):
+```
+sudo dnf install python3-devel
+python3 -m pip install setuptools --upgrade
+python3 -m pip install wheel --upgrade
+python3 -m pip install unicorn-binance-websocket-api --upgrade
+```
+
+### For zypper (openSUSE...):
+```
+sudo zypper in python3-devel 
+python3 -m pip install setuptools --upgrade
+python3 -m pip install wheel --upgrade
+python3 -m pip install unicorn-binance-websocket-api --upgrade
+```
+
+### For apt-cyg (Cygwin...):
+```
+apt-cyg install python3-devel
+python3 -m pip install setuptools --upgrade
+python3 -m pip install wheel --upgrade
+python3 -m pip install unicorn-binance-websocket-api --upgrade
+```
+
+### For brew (macOS):
+Do https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/wiki/ssl.SSLCertVerificationError-on-Mac-OS
+```
+<missing>
+python3 -m pip install setuptools --upgrade
+python3 -m pip install wheel --upgrade
+python3 -m pip install unicorn-binance-websocket-api --upgrade
+```
+
+## WINDOWS
+
+```
+<missing>
+py -m pip install setuptools --upgrade
+py -m pip install wheel --upgrade
+py -m pip install unicorn-binance-websocket-api --upgrade
 ```
