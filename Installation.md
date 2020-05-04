@@ -52,9 +52,8 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 ```
 
 ## WINDOWS
-
+Install "Build Tools for Visual Studio": https://visualstudio.microsoft.com/downloads/
 ```
-<missing>
 py -m pip install setuptools --upgrade
 py -m pip install wheel --upgrade
 py -m pip install unicorn-binance-websocket-api --upgrade
