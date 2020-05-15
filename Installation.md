@@ -4,7 +4,7 @@ If you run into errors, please try those hints:
 
 ### For apt (Ubuntu, Debian...):
 ```
-sudo apt-get install python3-dev 
+sudo apt-get install python3-dev gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-websocket-api --upgrade
@@ -12,7 +12,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 
 ### For yum (CentOS, RHEL...):
 ```
-sudo yum install python3-devel
+sudo yum install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-websocket-api --upgrade
@@ -20,7 +20,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 
 ### For dnf (Fedora...):
 ```
-sudo dnf install python3-devel
+sudo dnf install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-websocket-api --upgrade
@@ -28,7 +28,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 
 ### For zypper (openSUSE...):
 ```
-sudo zypper in python3-devel 
+sudo zypper in python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-websocket-api --upgrade
@@ -36,7 +36,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 
 ### For apt-cyg (Cygwin...):
 ```
-apt-cyg install python3-devel
+apt-cyg install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-websocket-api --upgrade
