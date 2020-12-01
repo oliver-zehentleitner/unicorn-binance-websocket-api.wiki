@@ -1,4 +1,4 @@
-| Exchange | Exchange string | Subscriptions |
+| Exchange | Exchange string | Max. subscriptions |
 | -------- | --------------- | ------------- |
 | binance.com | wss://stream.binance.com:9443/ | 1024 [[source](https://binance-docs.github.io/apidocs/spot/en/#change-log)] (2020-04-23)|
 | binance.com-testnet | wss://testnet.binance.vision/ | 1024 [[source](https://binance-docs.github.io/apidocs/spot/en/#change-log)] (2020-04-23) |
