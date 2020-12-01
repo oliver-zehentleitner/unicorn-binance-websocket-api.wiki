@@ -6,8 +6,8 @@
 | binance.com-margin-testnet | wss://testnet.binance.vision/ | 1024 [[source]()] |
 | binance.com-isolated_margin | wss://stream.binance.com:9443/ | 1024 [[source]()] |
 | binance.com-isolated_margin-testnet | wss://testnet.binance.vision/ | 1024 [[source]()] |
-| binance.com-futures | wss://fstream.binance.com/ | 200 [[source]()] |
-| binance.com-futures-testnet | wss://stream.binancefuture.com/ | 200 [[source]()] |
+| binance.com-futures | wss://fstream.binance.com/ | 200 [[source](https://binance-docs.github.io/apidocs/futures/en/#change-log)] |
+| binance.com-futures-testnet | wss://stream.binancefuture.com/ | 200 [[source](https://binance-docs.github.io/apidocs/futures/en/#change-log)] |
 | binance.je | wss://stream.binance.je:9443/ | 1024 [[source]()] |
 | binance.us | wss://stream.binance.us:9443/ | 1024 [[source]()] |
 | jex.com | wss://ws.jex.com/ | 1024 [[source]()] |
