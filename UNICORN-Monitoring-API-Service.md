@@ -34,5 +34,5 @@ OK, WARNING, CRITICAL or UNKOWN
 ![icinga2-demo](https://s3.gifyu.com/images/icinga2-unicorn_binance_websocket_api.png)
 
 ## Parameter
-Use `binance_websocket_api_manager.start_monitoring_api(warn_on_update=False)` to disable the WARNING status on 
+Use `manager.start_monitoring_api(warn_on_update=False)` to disable the WARNING status on 
 available updates.
