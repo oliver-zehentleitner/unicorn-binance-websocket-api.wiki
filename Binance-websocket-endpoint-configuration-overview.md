@@ -7,7 +7,7 @@
 | binance.com-isolated_margin | wss://stream.binance.com:9443/ | binance.com |
 | binance.com-isolated_margin-testnet | wss://testnet.binance.vision/ | binance.com |
 | binance.com-futures | wss://fstream.binance.com/ | 200 [[source](https://binance-docs.github.io/apidocs/futures/en/#change-log)] (2020-10-27) |
-| binance.com-futures-testnet | wss://stream.binancefuture.com/ | 200 [[source](https://binance-docs.github.io/apidocs/futures/en/#change-log)] (2020-10-27) |
+| binance.com-futures-testnet | wss://stream.binancefuture.com/ | binance.com-futures |
 | binance.je | wss://stream.binance.je:9443/ | binance.com |
 | binance.us | wss://stream.binance.us:9443/ | binance.com |
 | jex.com | wss://ws.jex.com/ | binance.com |
