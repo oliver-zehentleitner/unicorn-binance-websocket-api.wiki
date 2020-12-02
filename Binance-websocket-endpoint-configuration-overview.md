@@ -10,6 +10,6 @@
 | binance.com-futures-testnet | wss://stream.binancefuture.com/ | binance.com-futures |
 | binance.je | wss://stream.binance.je:9443/ | binance.com |
 | binance.us | wss://stream.binance.us:9443/ | binance.com |
-| jex.com | wss://ws.jex.com/ | binance.com |
+| jex.com | wss://ws.jex.com/ | 10 [[source (2019-10-28)](https://jexapi.github.io/api-doc/spot.html#change-log)] |
 | binance.org | wss://dex.binance.org/api/ | binance.com |
 | binance.org-testnet | wss://testnet-dex.binance.org/api | binance.com |
