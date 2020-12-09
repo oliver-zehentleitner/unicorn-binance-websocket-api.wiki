@@ -37,5 +37,5 @@ OK, WARNING, CRITICAL or UNKOWN
 Use `manager.start_monitoring_api(warn_on_update=False)` to disable the WARNING status on 
 available updates.
 
-Examples:
+## Examples:
 - [example_monitoring.py](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/blob/master/example_monitoring.py)
