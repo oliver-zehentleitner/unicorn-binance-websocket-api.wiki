@@ -12,6 +12,7 @@
 | binance.com-perpectual_coin_futures-testnet | wss://dstream.binancefuture.com | binance.com-futures | ![no](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/x-icon.png) [#issue134](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/issues/134) |
 | binance.je | wss://stream.binance.je:9443/ | binance.com | ![yes](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.us | wss://stream.binance.us:9443/ | binance.com | ![yes](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
+| trbinance.com | wss://stream.binance.cc/ | trbinance.com | ![yes](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | jex.com | wss://ws.jex.com/ | 10 [[source (2019-10-28)](https://jexapi.github.io/api-doc/spot.html#change-log)] | ![yes](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.org | wss://dex.binance.org/api/ | binance.com | ![yes](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.org-testnet | wss://testnet-dex.binance.org/api | binance.com | ![yes](https://raw.githubusercontent.com/oliver-zehentleitner/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
