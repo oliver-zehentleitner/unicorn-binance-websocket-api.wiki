@@ -8,7 +8,8 @@ Use [`pop_stream_signal_from_stream_signal_buffer()`](https://oliver-zehentleitn
 | DISCONNECT | This signal informs about a disconnect and also includes the last received data record. `last_received_data_record` can contain the last record or `None` | 
 | FIRST_RECEIVED_DATA | This signal informs about the first received data record. |
 
-Its possible to use a callback function instead of the `stream_signal_buffer`. Just provide the parameter `process_stream_signals`
+Its possible to use a callback function instead of the `stream_signal_buffer`. Just provide the parameter `process_stream_signals` to [`BinanceWebSocketApiManager()`](https://oliver-zehentleitner.github.io/unicorn-binance-websocket-api/unicorn_binance_websocket_api.html?highlight=binancewebsocketapimanager#unicorn_binance_websocket_api.unicorn_binance_websocket_api_manager.BinanceWebSocketApiManager).
 
 ## Examples: 
-- [example_stream_signal.py](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/blob/master/example_stream_signal.py)
+- [example_streams_signals.py](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/blob/master/example_stream_signals.py)
+- [example_streams_signals_callback.py](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/blob/master/example_stream_signals_callback.py)
