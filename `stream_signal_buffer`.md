@@ -10,6 +10,6 @@ Use [`pop_stream_signal_from_stream_signal_buffer()`](https://oliver-zehentleitn
 
 Its possible to use a callback function instead of the `stream_signal_buffer`. Just provide the parameter `process_stream_signals` to [`BinanceWebSocketApiManager()`](https://oliver-zehentleitner.github.io/unicorn-binance-websocket-api/unicorn_binance_websocket_api.html?highlight=binancewebsocketapimanager#unicorn_binance_websocket_api.unicorn_binance_websocket_api_manager.BinanceWebSocketApiManager).
 
-## Examples: 
+## Examples
 - [example_streams_signals.py](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/blob/master/example_stream_signals.py)
 - [example_streams_signals_callback.py](https://github.com/oliver-zehentleitner/unicorn-binance-websocket-api/blob/master/example_stream_signals_callback.py)
