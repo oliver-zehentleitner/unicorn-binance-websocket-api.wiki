@@ -43,7 +43,7 @@ python3 -m pip install unicorn-binance-websocket-api --upgrade
 ```
 
 ### For brew (macOS):
-Do https://github.com/oliver-zehentleitner/unicorn-binance-suite/wiki/ssl.SSLCertVerificationError-on-Mac-OS
+Do https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/ssl.SSLCertVerificationError-on-Mac-OS
 
 ```
 python3 -m pip install setuptools --upgrade
