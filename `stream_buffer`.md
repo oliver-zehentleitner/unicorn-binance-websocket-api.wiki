@@ -9,6 +9,8 @@ If you get errors during processing the received data, for example the database 
 
 To observe the `stream_buffer` use [`get_stream_buffer_byte_size()`](https://lucit-systems-and-development.github.io/unicorn-binance-websocket-api/unicorn_binance_websocket_api.html?highlight=stream_buffer#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager.get_stream_buffer_byte_size) and [`get_stream_buffer_length()`](https://lucit-systems-and-development.github.io/unicorn-binance-websocket-api/unicorn_binance_websocket_api.html?highlight=stream_buffer#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager.get_stream_buffer_byte_size).
 
+It is possible to replace the `stream_buffer` with a custom [`callback function`](https://unicorn-binance-websocket-api.docs.lucit.tech/README.html#or-with-a-callback-function-just-do). 
+
 ## Examples
 - [example_stream_buffer.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_buffer.py)
 - [example_stream_buffer_extended.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_buffer_extended.py)
