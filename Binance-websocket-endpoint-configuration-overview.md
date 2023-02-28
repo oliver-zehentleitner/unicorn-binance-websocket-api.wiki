@@ -1,4 +1,4 @@
-| Exchange | Exchange string | Max. subscriptions | Supported |
+| Exchange string | Exchange url | Max. subscriptions | Supported |
 | -------- | --------------- | ------------------ | --------- |
 | binance.com | wss://stream.binance.com:9443/ | 1024 [[source (2020-04-23)](https://binance-docs.github.io/apidocs/spot/en/#change-log)]| ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.com-testnet | wss://testnet.binance.vision/ | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
