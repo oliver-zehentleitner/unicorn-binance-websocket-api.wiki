@@ -12,3 +12,4 @@ Conda-Forge feedstock: https://github.com/conda-forge/unicorn-binance-websocket-
 4. ./pypi/upload_wheel.sh
 5. Create Github Release and upload files 
 6. Edit discussion title (add version)
+7. Open Feedstock repo, fork it, increase version and hash in recipe, PR, wait
