@@ -1,3 +1,5 @@
+## Predefined and supported settings of [`BinanceWebSocketApiManager()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager):
+
 | Exchange string | Exchange url | Max. subscriptions | Supported |
 | -------- | --------------- | ------------------ | --------- |
 | binance.com | wss://stream.binance.com:9443/ | 1024 [[source (2020-04-23)](https://binance-docs.github.io/apidocs/spot/en/#change-log)]| ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
@@ -15,5 +17,10 @@
 | binance.org | wss://dex.binance.org/api/ | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.org-testnet | wss://testnet-dex.binance.org/api | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 
-## Override connection settings of [`BinanceWebSocketApiManager()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager): 
-websocket_base_uri, max_subscriptions_per_stream, restful_base_uri, restful_path_userdata, exchange_type
+## Override connection settings of [`BinanceWebSocketApiManager()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager)
+### Parameter
+- `websocket_base_uri`
+- `max_subscriptions_per_stream`
+- `restful_base_uri`
+- `restful_path_userdata`
+- `exchange_type`
