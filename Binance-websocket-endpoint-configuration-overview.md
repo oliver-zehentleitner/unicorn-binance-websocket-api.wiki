@@ -18,7 +18,7 @@
 | binance.org-testnet | wss://testnet-dex.binance.org/api | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 
 ## Override connection settings of [`BinanceWebSocketApiManager()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager)
-### Parameter
+### Parameter list
 - `websocket_base_uri`
 - `max_subscriptions_per_stream`
 - `restful_base_uri`
