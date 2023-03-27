@@ -1,4 +1,4 @@
-## Predefined and supported settings of [`BinanceWebSocketApiManager()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager):
+## Predefined and supported settings of [`BinanceWebSocketApiManager()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager)
 
 | Exchange string | Exchange url | Max. subscriptions | Supported |
 | -------- | --------------- | ------------------ | --------- |
