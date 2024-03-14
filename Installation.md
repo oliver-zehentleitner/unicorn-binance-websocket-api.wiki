@@ -1,1 +1,1 @@
-https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/Installation
+Moved here: https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/Installation
