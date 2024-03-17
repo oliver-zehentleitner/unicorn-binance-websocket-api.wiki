@@ -1,4 +1,4 @@
-Receive signals about changes in the status of your stream.
+Receive signals about changes in the status of your stream with the [`stream_signal_buffer`](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/wiki/%60stream_signal_buffer%60) or with an [event-based callback function](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/wiki/%60stream_signals%60-callback).
 
 | Type | Info |
 | ---- | ---- |
