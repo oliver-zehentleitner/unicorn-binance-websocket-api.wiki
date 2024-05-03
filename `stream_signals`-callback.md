@@ -4,8 +4,8 @@ Its possible to use a callback function instead of the [`stream_signal_buffer`](
 
 Example function for `process_stream_signals`:
 ````
-def processing_of_stream_signals(signal_type=False, stream_id=False, data_record=False):
-    print(f"Received stream signal: {signal_type} - {stream_id} - {data_record}")
+def processing_of_stream_signals(signal_type=False, stream_id=False, data_record=False, error_msg=None):
+    print(f"Received stream signal: {signal_type} - {stream_id} - {data_record} - {error_msg}")
 ````
 
 ## Example files
