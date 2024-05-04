@@ -1,6 +1,6 @@
 Usually you want to know when a stream is working and when it is not. This can be useful to know that your own system is currently "blind" and you may want to close open positions to be on the safe side, know that indicators will now provide incorrect values or that you have to reload the missing data via REST as an alternative. 
 
-For this purpose, the UNICORN Binance WebSocket API provides so-called STREAM SIGNALS, which are used to tell your code in real time when a stream is connected, when it received its first data record, when it was disconnected and stopped, and when the stream cannot be restored.
+For this purpose, the UNICORN Binance WebSocket API provides so-called STREAM SIGNALS, which are used to tell your code in real time when a stream is connected, when it received its first data record, when it was disconnected and stopped, and when the stream cannot be restarted.
 
 Receive signals about changes in the status of your stream with the [`stream_signal_buffer`](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/wiki/%60stream_signal_buffer%60) or with an [event-based callback function](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/wiki/%60stream_signals%60-callback).
 
