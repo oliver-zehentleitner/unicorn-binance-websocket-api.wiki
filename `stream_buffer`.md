@@ -11,7 +11,7 @@ To observe the `stream_buffer` use [`get_stream_buffer_byte_size()`](https://luc
 
 Reset/clear a `stream_buffer` with [`clear_stream_buffer()`](https://unicorn-binance-websocket-api.docs.lucit.tech/unicorn_binance_websocket_api.html#unicorn_binance_websocket_api.manager.BinanceWebSocketApiManager.clear_stream_buffer)
 
-It is possible to replace the `stream_buffer` with a custom [`callback function`](https://unicorn-binance-websocket-api.docs.lucit.tech/README.html?highlight=callback%20function#or-with-a-callback-function-just-do). 
+It is possible to replace the `stream_buffer` with a custom [`callback function`](https://unicorn-binance-websocket-api.docs.lucit.tech/readme.html#or-with-a-callback-function-just-do). 
 
 ## Examples
 - [example_stream_buffer.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_buffer.py)
