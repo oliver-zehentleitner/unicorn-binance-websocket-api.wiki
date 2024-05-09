@@ -6,5 +6,5 @@ Example:
 [Try this demo](https://unicorn-binance-websocket-api.docs.lucit.tech/readme.html#stream-signals-know-the-state-of-your-streams)
 
 ## Example files
-- [example_streams_signals.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_signals.py)
-- [example_streams_signals_callback.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_signals_callback.py)
+- [example_streams_signals.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/examples/_archive/example_stream_signals.py)
+- [example_streams_signals_callback.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/examples/_archive/example_stream_signals_callback.py)
