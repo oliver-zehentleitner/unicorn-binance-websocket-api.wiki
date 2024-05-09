@@ -7,5 +7,5 @@ Use [`pop_stream_signal_from_stream_signal_buffer()`](https://lucit-systems-and-
 Its possible to use an [event based callback function](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/wiki/%60stream_signals%60-callback) instead of the `stream_signal_buffer`.
 
 ## Example files
-- [example_streams_signals.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_signals.py)
-- [example_streams_signals_callback.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/example_stream_signals_callback.py)
+- [example_streams_signals.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/examples/_archive/example_stream_signals.py)
+- [example_streams_signals_callback.py](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/examples/_archive/example_stream_signals_callback.py)
