@@ -24,4 +24,4 @@ logging.basicConfig(level=logging.DEBUG,
 ````
 
 Full example file:
-https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/examples/example_logging.py
+https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/examples/_archive/example_logging.py
