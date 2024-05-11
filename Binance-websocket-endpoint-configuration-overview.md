@@ -13,7 +13,6 @@
 | binance.com-coin_futures | wss://dstream.binance.com/ | 200 [[source (2021-04-15)](https://binance-docs.github.io/apidocs/delivery/en/#websocket-market-streams)] | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) Not complete: [issue#134](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/issues/134) |
 | binance.us | wss://stream.binance.us:9443/ | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | trbinance.com | wss://stream-cloud.trbinance.com/ | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) NO USERDATA! |
-| jex.com | wss://ws.jex.com/ | 10 [[source (2019-10-28)](https://jexapi.github.io/api-doc/spot.html#change-log)] | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.org | wss://dex.binance.org/api/ | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 | binance.org-testnet | wss://testnet-dex.binance.org/api | binance.com | ![yes](https://raw.githubusercontent.com/lucit-systems-and-development/unicorn-binance-websocket-api/master/images/misc/ok-icon.png) |
 
